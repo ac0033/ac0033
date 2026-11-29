@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-11-28T12:00:03.391Z",
+  "generatedAt": "2026-11-29T12:13:56.992Z",
   "owner": "ac0033",
-  "count": 14,
+  "count": 15,
   "repos": {
+    "agent-treasure-chest": {
+      "name": "agent-treasure-chest",
+      "url": "https://github.com/ac0033/agent-treasure-chest",
+      "description": "Agent 百宝箱：本机各宿主接入的公开插件原版归档（分类索引 + 许可分级说明）",
+      "archived": false,
+      "fork": false,
+      "readme_sha": "2d6a4f572abb",
+      "release": null
+    },
     "CMU-IDeeL.github.io": {
       "name": "CMU-IDeeL.github.io",
       "url": "https://github.com/ac0033/CMU-IDeeL.github.io",
