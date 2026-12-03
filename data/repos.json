@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:36:32.892Z",
+  "generatedAt": "2026-12-03T02:42:44.336Z",
   "owner": "ac0033",
   "count": 19,
   "repos": {
@@ -144,8 +144,8 @@
       "description": "Product Dev：面向 Claude Code、Codex 和 DeepSeek Harness 的产品开发插件，从需求、原型与架构到开发、测试、审查与交付。",
       "archived": false,
       "fork": false,
-      "readme_sha": "e151f4097f1b",
-      "release": "v0.8.2"
+      "readme_sha": "6a992d899a2e",
+      "release": "v0.8.3"
     },
     "skills": {
       "name": "skills",
@@ -153,7 +153,7 @@
       "description": "面向 Claude Code、Codex、DeepSeek Harness 及其他 Agent 的工具与插件集合。各工具独立维护、按需安装，涵盖产品设计、软件工程与交付。",
       "archived": false,
       "fork": false,
-      "readme_sha": "e3f0e0ff317f",
+      "readme_sha": "3c5153eeb787",
       "release": "product-dev-v0.2.4"
     },
     "white-box-explainer": {
